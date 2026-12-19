@@ -17,7 +17,7 @@
 
   const WIDTH = canvas.width;
   const HEIGHT = canvas.height;
-  const DURATION = 60;
+  const DURATION = 30;
   const TOTAL_LIVES = 3;
   const starImage = new Image();
   starImage.src = './assets/star.svg';
