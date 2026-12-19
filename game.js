@@ -33,7 +33,7 @@
   let objects = [];
   let particles = [];
   let keys = { left: false, right: false };
-  let player = { x: WIDTH / 2, y: HEIGHT - 62, width: 76, height: 34, speed: 390 };
+  let player = { x: WIDTH / 2, y: HEIGHT - 62, width: 76, height: 34, speed: 470 };
   let backgroundStars = Array.from({ length: 90 }, () => ({
     x: Math.random() * WIDTH,
     y: Math.random() * HEIGHT,
@@ -140,7 +140,7 @@
     }
     if (meteorTimer <= 0) {
       spawnMeteor();
-      meteorTimer = 1.05 + Math.random() * .75;
+      meteorTimer = 2.1 + Math.random() * 1.5;
     }
 
     for (let i = objects.length - 1; i >= 0; i--) {
