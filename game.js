@@ -136,11 +136,11 @@
     meteorTimer -= dt;
     if (starTimer <= 0) {
       spawnStar();
-      starTimer = .65 + Math.random() * .45;
+      starTimer = .49 + Math.random() * .34;
     }
     if (meteorTimer <= 0) {
       spawnMeteor();
-      meteorTimer = 1.05 + Math.random() * .75;
+      meteorTimer = .45 + Math.random() * .38;
     }
 
     for (let i = objects.length - 1; i >= 0; i--) {
