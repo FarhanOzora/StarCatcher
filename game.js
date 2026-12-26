@@ -149,7 +149,7 @@
       object.rotation += (object.spin || .8) * dt;
       if (circleRectCollision(object, player)) {
         if (object.type === 'star') {
-          score += 10;
+          score += 20;
           addBurst(object.x, object.y, '#ffe16e', 13);
         } else {
           lives -= 1;
